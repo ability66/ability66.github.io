@@ -66,7 +66,6 @@ export default function Home() {
             <strong> Graph4LLM</strong>, and efficient learning and inference.
           </p>
           <div className="links">
-            <a className="primary-link" href="https://scholar.google.com/citations?user=vE0PenEAAAAJ&hl=zh-CN">Google Scholar</a>
             <a href="https://github.com/ability66">GitHub</a>
             <a href="https://arxiv.org/abs/2605.09993">R-GFM Paper</a>
           </div>
@@ -192,7 +191,6 @@ export default function Home() {
           </div>
           <div className="footer-links">
             <a href="https://github.com/ability66">GitHub</a>
-            <a href="https://scholar.google.com/citations?user=vE0PenEAAAAJ&hl=zh-CN">Scholar</a>
             <a href="#top">Back to top ↑</a>
           </div>
         </div>
